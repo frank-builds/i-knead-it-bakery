@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.orig
+
+# Netlify local dev
+.netlify/
+
+# Node (if a build step is ever added)
+node_modules/
+npm-debug.log*
+package-lock.json
